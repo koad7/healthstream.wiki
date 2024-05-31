@@ -2,7 +2,7 @@
 
 #### 1. Introduction
 1.1 Purpose
-The purpose of this document is to outline the requirements for building a real-time streaming and analysis microservice. The system will ingest, process, and visualize data from various sensors in real-time, serving as a demo project for an interview at pRed Roche.
+The purpose of this document is to outline the requirements for building a real-time streaming and analysis microservices. The system will ingest, process, and visualize data from various sensors in real-time, serving as a demo project for an interview at pRed Roche.
 
 1.2 Scope
 This project encompasses data ingestion using Kafka, real-time data processing with Pyspark, building a microservice with FastAPI, data storage in PostgreSQL, and a React-based frontend for real-time visualization. The entire application will be containerized using Docker and orchestrated with Kubernetes for deployment on AWS.
